@@ -26,12 +26,12 @@
     "electron": "^43.2.0",
     "electron-builder": "^26.15.3",
     "eslint": "^9",
-    "eslint-config-next": "16.2.10",
+    "eslint-config-next": "16.5.3",
     "framer-motion": "^12.42.2",
     "get-port": "^7.2.0",
     "js-yaml": "^5.2.2",
     "lucide-react": "^1.31.0",
-    "next": "16.2.11",
+    "next": "16.5.3",
     "png-to-ico": "^3.0.2",
     "puppeteer-core": "^25.3.0",
     "radix-ui": "^1.6.4",
@@ -105,6 +105,14 @@
     },
     "@eslint/eslintrc": {
       "minimatch": "^10.2.6"
+    },
+    "flatted": "^3.6.1",
+    "form-data": "^4.0.7",
+    "electron-updater": {
+      "semver": "^7.8.6"
+    },
+    "app-builder-lib": {
+      "semver": "^7.8.6"
     }
   },
   "main": "main.js",
